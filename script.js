@@ -1,4 +1,4 @@
-/*Desafio do Classificador de Nível do Heroi*/
+/*Desafio do Classificador de Nível do Herói*/
 
 /*Declarando variáveis*/
 let nomeHeroi = "Cloversvaldo da Silva";
